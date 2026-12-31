@@ -267,6 +267,9 @@ p { margin: 0 0 16px; text-wrap: pretty; }
 .entry .what strong { font-weight: 600; }
 .entry .what .org { color: var(--ink-60); font-style: italic; }
 .entry .what p { margin: 6px 0 0; font-size: 14px; }
+.entry .what ul.bullets { margin: 6px 0 0; padding-left: 18px; font-size: 14px; }
+.entry .what ul.bullets li { margin: 3px 0; }
+.entry .what ul.bullets li::marker { color: var(--ink-60); }
 @media (max-width: 560px) {
   .entry { grid-template-columns: 1fr; gap: 2px; }
   .entry .when { padding-top: 0; }
